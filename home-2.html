@@ -40,11 +40,12 @@
 
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="home-2.html" class="nav-link active">Home2</a>
-        <a href="about.html" class="nav-link">About Us</a>
-        <a href="services.html" class="nav-link">Services & Industries</a>
-        <a href="case-studies.html" class="nav-link">Case Studies</a>
+        <a href="home-2.html" class="nav-link active">Home 2</a>
+        <a href="services.html" class="nav-link">What They Do</a>
+        <a href="industries.html" class="nav-link">Who They Help</a>
+        <a href="case-studies.html" class="nav-link">Case Studies & Proof</a>
         <a href="supplier-network.html" class="nav-link">Supplier Network</a>
+        <a href="about.html" class="nav-link">About Us</a>
         <a href="contact.html" class="nav-link">Contact</a>
 
         <div class="mobile-drawer-actions">
@@ -91,71 +92,119 @@
   </header>
 
   <main>
-    <!-- Hero Section (Center-Aligned) -->
-    <section class="section page-hero-section">
+    <!-- Distinct Home Page 2 Hero: Asymmetrical Sourcing Command Center -->
+    <section class="home-2-hero">
       <div class="container">
-        <div class="hero-center-box">
-          <div class="section-label copper">Supply Chain Intelligence Matrix</div>
-          <h1 style="margin-bottom: 24px;">
-            Precision Supplier Discovery & Cost Architecture.
-          </h1>
-          <p class="section-subtitle">
-            Nexolve delivers deep-tier visibility, financial stress-testing, and algorithmic price benchmarking to derisk complex global supply ecosystems.
-          </p>
-
-          <div class="btn-group-center" style="margin-bottom: 40px;">
-            <a href="supplier-network.html" class="btn btn-gold">Search Sourcing Directory</a>
-            <a href="#workflow" class="btn btn-secondary">Explore Sourcing Workflow ↓</a>
-          </div>
-        </div>
-
-        <!-- Live Intelligence HUD Card (Interactive JS Controls) -->
-        <div class="card hud-card" id="supplierRadarHUD" style="max-width: 860px; margin: 0 auto; background:#15181B; border: 1px solid rgba(199, 164, 90, 0.3); box-shadow: var(--shadow-gold); padding: clamp(24px, 4vw, 36px);">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px; gap:12px; width:100%; flex-wrap:wrap;">
-            <div style="display:flex; align-items:center; gap:8px;">
-              <span class="pulse-dot"></span>
-              <span class="mono text-gold" style="font-size:0.8rem; font-weight:700;">SUPPLIER RADAR HUD</span>
+        <div class="home-2-hero-grid">
+          <!-- Left Column: Editorial & Strategic Direct Procurement -->
+          <div class="home-2-hero-content">
+            <div class="section-label copper" style="margin-bottom:14px; display:inline-flex;">
+              ● DIRECT SOURCING INFRASTRUCTURE
             </div>
-            <span class="badge badge-active" id="hudActiveSectorBadge">Sector: Direct Materials</span>
-          </div>
 
-          <!-- Interactive HUD Sector Selector -->
-          <div class="hud-sector-pills" style="display:flex; gap:8px; margin-bottom:20px; flex-wrap:wrap; justify-content:center;">
-            <button class="hud-pill active" data-sector="direct">Direct Materials</button>
-            <button class="hud-pill" data-sector="packaging">Packaging & Corrugated</button>
-            <button class="hud-pill" data-sector="capex">Industrial & Capex</button>
-            <button class="hud-pill" data-sector="pharma">Pharma & Medical</button>
-          </div>
+            <h1 class="home-2-hero-title">
+              Precision Vendor Discovery.
+              <span style="background:linear-gradient(135deg, var(--color-gold) 0%, var(--color-copper-hover) 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; display:block;">
+                Audited Quality. Guaranteed SLAs.
+              </span>
+            </h1>
 
-          <div style="display:flex; flex-direction:column; gap:18px; width:100%;">
-            <div>
-              <div style="display:flex; justify-content:space-between; font-size:0.85rem; margin-bottom:6px; gap:8px;">
-                <span>Vetted Tier-1 Production Capacity</span>
-                <span class="mono text-copper-bright" id="hudCapacityVal">94.8% Active</span>
+            <p class="home-2-hero-lede">
+              Nexolve connects enterprise buyers directly with accredited Tier-1 factories across 42 countries. Bypassing speculative intermediaries, executing blind RFQs, enforcing on-site CMM metrology inspection, and locking production lead times with financial penalty SLAs.
+            </p>
+
+            <div class="home-2-sla-banner">
+              <span>⚡ <strong>48-Hour Vendor Shortlist</strong> • ANSI/ASQ Z1.4 Inspection Gated • Net 60/90 MSAs</span>
+            </div>
+
+            <div style="display:flex; gap:14px; flex-wrap:wrap; width:100%;">
+              <a href="contact.html#contact-form" class="btn btn-primary btn-lg">Request Sourcing Proposal →</a>
+              <a href="supplier-network.html" class="btn btn-secondary btn-lg">Browse 1,420+ Suppliers</a>
+            </div>
+
+            <!-- Distinct Operational Metrics Strip -->
+            <div class="home-2-hero-metrics">
+              <div class="home-2-metric-item">
+                <div class="home-2-metric-val">1,420+</div>
+                <div class="home-2-metric-lbl">Audited Plants</div>
               </div>
-              <div class="progress-bar-wrap"><div class="progress-bar-fill" id="hudCapacityBar" style="width: 94.8%;"></div></div>
-            </div>
-
-            <div>
-              <div style="display:flex; justify-content:space-between; font-size:0.85rem; margin-bottom:6px; gap:8px;">
-                <span>Contract Compliance & ESG Rating</span>
-                <span class="mono text-gold" id="hudEsgVal">98.2% A+</span>
+              <div class="home-2-metric-item">
+                <div class="home-2-metric-val">-18.4%</div>
+                <div class="home-2-metric-lbl">Cost Variance</div>
               </div>
-              <div class="progress-bar-wrap"><div class="progress-bar-fill" id="hudEsgBar" style="width: 98.2%; background:var(--color-gold);"></div></div>
-            </div>
-
-            <div>
-              <div style="display:flex; justify-content:space-between; font-size:0.85rem; margin-bottom:6px; gap:8px;">
-                <span>Category Unit Cost Optimization</span>
-                <span class="mono text-copper-bright" id="hudSavingsVal">-19.4% Avg</span>
+              <div class="home-2-metric-item">
+                <div class="home-2-metric-val">&lt;0.02%</div>
+                <div class="home-2-metric-lbl">Defect Tolerance</div>
               </div>
-              <div class="progress-bar-wrap"><div class="progress-bar-fill" id="hudSavingsBar" style="width: 82%;"></div></div>
+              <div class="home-2-metric-item">
+                <div class="home-2-metric-val">99.4%</div>
+                <div class="home-2-metric-lbl">OTIF Deliveries</div>
+              </div>
             </div>
           </div>
 
-          <div style="margin-top:24px; padding-top:16px; border-top:1px solid rgba(255,255,255,0.06); display:flex; justify-content:space-between; align-items:center; gap:12px; width:100%; flex-wrap:wrap;">
-            <span class="mono" style="font-size:0.75rem; color:var(--text-muted);">MONITORED SPEND LANES</span>
-            <span class="mono text-white" id="hudSpendVal" style="font-weight:700;">$1.24B Sourced</span>
+          <!-- Right Column: Live Sourcing Cockpit & Interactive Radar HUD -->
+          <div>
+            <div class="home-2-cockpit-card" id="supplierRadarHUD">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px; gap:12px; width:100%; flex-wrap:wrap;">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="pulse-dot"></span>
+                  <span class="mono text-gold" style="font-size:0.8rem; font-weight:700;">LIVE SOURCING RADAR HUD</span>
+                </div>
+                <span class="badge badge-active" id="hudActiveSectorBadge">Sector: Direct Materials</span>
+              </div>
+
+              <!-- Interactive HUD Sector Selector -->
+              <div class="hud-sector-pills" style="display:flex; gap:8px; margin-bottom:20px; flex-wrap:wrap; justify-content:flex-start;">
+                <button class="hud-pill active" data-sector="direct">Direct Materials</button>
+                <button class="hud-pill" data-sector="packaging">Packaging</button>
+                <button class="hud-pill" data-sector="capex">Industrial Capex</button>
+                <button class="hud-pill" data-sector="pharma">Pharma & Medical</button>
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:18px; width:100%;">
+                <div>
+                  <div style="display:flex; justify-content:space-between; font-size:0.85rem; margin-bottom:6px; gap:8px;">
+                    <span>Vetted Tier-1 Production Capacity</span>
+                    <span class="mono text-copper-bright" id="hudCapacityVal">94.8% Active</span>
+                  </div>
+                  <div class="progress-bar-wrap"><div class="progress-bar-fill" id="hudCapacityBar" style="width: 94.8%;"></div></div>
+                </div>
+
+                <div>
+                  <div style="display:flex; justify-content:space-between; font-size:0.85rem; margin-bottom:6px; gap:8px;">
+                    <span>Contract Compliance & ESG Rating</span>
+                    <span class="mono text-gold" id="hudEsgVal">98.2% A+</span>
+                  </div>
+                  <div class="progress-bar-wrap"><div class="progress-bar-fill" id="hudEsgBar" style="width: 98.2%; background:var(--color-gold);"></div></div>
+                </div>
+
+                <div>
+                  <div style="display:flex; justify-content:space-between; font-size:0.85rem; margin-bottom:6px; gap:8px;">
+                    <span>Category Unit Cost Optimization</span>
+                    <span class="mono text-copper-bright" id="hudSavingsVal">-19.4% Avg</span>
+                  </div>
+                  <div class="progress-bar-wrap"><div class="progress-bar-fill" id="hudSavingsBar" style="width: 82%;"></div></div>
+                </div>
+              </div>
+
+              <!-- Live Sourcing Operational Status Strip -->
+              <div style="margin-top:20px; padding:12px; background:rgba(0,0,0,0.3); border-radius:var(--radius-xs); border:1px solid rgba(255,255,255,0.05); display:flex; justify-content:space-between; align-items:center; gap:10px; font-family:var(--font-mono); font-size:0.75rem;">
+                <span style="color:var(--text-muted);">CURRENT STATUS:</span>
+                <span class="text-gold" style="font-weight:700;">● Active Blind RFQ Solicitation</span>
+              </div>
+
+              <div style="margin-top:16px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.06); display:flex; justify-content:space-between; align-items:center; gap:12px; width:100%; flex-wrap:wrap;">
+                <span class="mono" style="font-size:0.75rem; color:var(--text-muted);">MONITORED SPEND LANES</span>
+                <span class="mono text-white" id="hudSpendVal" style="font-weight:700;">$1.24B Sourced</span>
+              </div>
+
+              <div style="margin-top:16px;">
+                <a href="supplier-network.html#sourcing-form" class="btn btn-gold btn-sm" style="width:100%; justify-content:center;">
+                  Initiate Sector RFQ Dispatch →
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -516,23 +565,25 @@
         </div>
 
         <div>
-          <h4 class="footer-heading">Explore</h4>
+          <h4 class="footer-heading">What We Do</h4>
           <ul class="footer-links">
-            <li><a href="services.html" class="footer-link">Services</a></li>
-            <li><a href="home-2.html" class="footer-link">Platforms</a></li>
-            <li><a href="services.html#industries" class="footer-link">Industries</a></li>
-            <li><a href="case-studies.html" class="footer-link">Work</a></li>
-            <li><a href="case-studies.html#whitepapers" class="footer-link">Insights</a></li>
+            <li><a href="services.html" class="footer-link">Core Sourcing Services</a></li>
+            <li><a href="services.html#supplier-selection" class="footer-link">Supplier Selection & Vetting</a></li>
+            <li><a href="services.html#cost-optimization" class="footer-link">Cost Optimization & Negotiations</a></li>
+            <li><a href="services.html#quality-checks" class="footer-link">Quality Checks & Inspection</a></li>
+            <li><a href="services.html#delivery-timelines" class="footer-link">Delivery Timelines & OTIF</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-heading">Company</h4>
+          <h4 class="footer-heading">Who We Help</h4>
           <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About</a></li>
-            <li><a href="home-2.html#workflow" class="footer-link">Process</a></li>
-            <li><a href="supplier-network.html" class="footer-link">Supplier Network</a></li>
-            <li><a href="contact.html" class="footer-link">Contact</a></li>
+            <li><a href="industries.html#automotive" class="footer-link">Automotive & Heavy Industry</a></li>
+            <li><a href="industries.html#healthcare" class="footer-link">Pharma & Healthcare</a></li>
+            <li><a href="industries.html#capex" class="footer-link">Industrial Capex</a></li>
+            <li><a href="industries.html#packaging" class="footer-link">Sustainable Packaging</a></li>
+            <li><a href="industries.html#energy" class="footer-link">Oil, Gas & Energy</a></li>
+            <li><a href="industries.html#electronics" class="footer-link">High-Tech & Electronics</a></li>
           </ul>
         </div>
 
@@ -540,9 +591,9 @@
           <h4 class="footer-heading">Client Portal</h4>
           <ul class="footer-links">
             <li><a href="dashboard.html" class="footer-link">Client Dashboard (07)</a></li>
-            <li><a href="login.html" class="footer-link">Client Login</a></li>
-            <li><a href="register.html" class="footer-link">Enterprise Registration</a></li>
-            <li><a href="supplier-network.html#sourcing-form" class="footer-link">Submit New RFQ</a></li>
+            <li><a href="case-studies.html" class="footer-link">Case Studies & Proof</a></li>
+            <li><a href="supplier-network.html" class="footer-link">Supplier Network Directory</a></li>
+            <li><a href="contact.html#contact-form" class="footer-link">Submit New RFQ Brief</a></li>
           </ul>
         </div>
       </div>

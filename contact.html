@@ -41,11 +41,12 @@
 
       <nav class="nav-links" id="mainNav">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="home-2.html" class="nav-link">Home2</a>
-        <a href="about.html" class="nav-link">About Us</a>
-        <a href="services.html" class="nav-link">Services & Industries</a>
-        <a href="case-studies.html" class="nav-link">Case Studies</a>
+        <a href="home-2.html" class="nav-link">Home 2</a>
+        <a href="services.html" class="nav-link">What They Do</a>
+        <a href="industries.html" class="nav-link">Who They Help</a>
+        <a href="case-studies.html" class="nav-link">Case Studies & Proof</a>
         <a href="supplier-network.html" class="nav-link">Supplier Network</a>
+        <a href="about.html" class="nav-link">About Us</a>
         <a href="contact.html" class="nav-link active">Contact</a>
 
         <div class="mobile-drawer-actions">
@@ -342,7 +343,7 @@
     <!-- 3. Direct Contact & RFQ Submission Form -->
     <section class="section" id="contact-form">
       <div class="container">
-        <div style="max-width:840px; margin:0 auto;">
+        <div style="max-width:840px; margin:0 auto; width:100%; box-sizing:border-box;">
           <div class="section-header-center">
             <div class="section-label copper">Confidential Direct Inquiry</div>
             <h2 class="section-title">Send a Direct Message or Procurement Brief</h2>
@@ -351,7 +352,7 @@
             </p>
           </div>
 
-          <div class="card contact-form-card" style="border:1px solid rgba(184, 107, 69, 0.35); padding: clamp(24px, 4vw, 44px); box-shadow:var(--shadow-lg); text-align:left; align-items:stretch;">
+          <div class="card contact-form-card" style="border:1px solid rgba(184, 107, 69, 0.35); padding: clamp(20px, 4vw, 44px); box-shadow:var(--shadow-lg); text-align:left; align-items:stretch; width:100%; max-width:100%; box-sizing:border-box; overflow:hidden;">
             <form id="contactPageForm" onsubmit="handleContactPageSubmit(event)">
               <div class="grid-2">
                 <div class="form-group">
@@ -409,8 +410,15 @@
                 <div class="form-file-sub">Encrypted File Handling • PDF, DOCX, XLSX, ZIP up to 50MB</div>
               </div>
 
-              <div class="btn-group-center">
-                <button type="submit" class="btn btn-primary btn-lg" style="width:100%; max-width:380px;">
+              <!-- Fast Turnaround Notice -->
+              <div style="display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:20px; font-family:var(--font-mono); font-size:0.78rem; color:var(--color-gold); text-align:center; flex-wrap:wrap;">
+                <span>⚡ <strong>Guaranteed 24-Hour SLA Response</strong></span>
+                <span>•</span>
+                <span>Initial Vendor Shortlist within 48 Hours</span>
+              </div>
+
+              <div class="btn-group-center" style="width:100%; max-width:100%;">
+                <button type="submit" class="btn btn-primary btn-lg" style="width:100%; max-width:380px; white-space:normal; word-break:break-word; text-align:center;">
                   Dispatch Message to Sourcing Desk →
                 </button>
               </div>
@@ -484,23 +492,25 @@
         </div>
 
         <div>
-          <h4 class="footer-heading">Explore</h4>
+          <h4 class="footer-heading">What We Do</h4>
           <ul class="footer-links">
-            <li><a href="services.html" class="footer-link">Services</a></li>
-            <li><a href="home-2.html" class="footer-link">Platforms</a></li>
-            <li><a href="services.html#industries" class="footer-link">Industries</a></li>
-            <li><a href="case-studies.html" class="footer-link">Work</a></li>
-            <li><a href="case-studies.html#whitepapers" class="footer-link">Insights</a></li>
+            <li><a href="services.html" class="footer-link">Core Sourcing Services</a></li>
+            <li><a href="services.html#supplier-selection" class="footer-link">Supplier Selection & Vetting</a></li>
+            <li><a href="services.html#cost-optimization" class="footer-link">Cost Optimization & Negotiations</a></li>
+            <li><a href="services.html#quality-checks" class="footer-link">Quality Checks & Inspection</a></li>
+            <li><a href="services.html#delivery-timelines" class="footer-link">Delivery Timelines & OTIF</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-heading">Company</h4>
+          <h4 class="footer-heading">Who We Help</h4>
           <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About</a></li>
-            <li><a href="home-2.html#workflow" class="footer-link">Process</a></li>
-            <li><a href="supplier-network.html" class="footer-link">Supplier Network</a></li>
-            <li><a href="contact.html" class="footer-link">Contact</a></li>
+            <li><a href="industries.html#automotive" class="footer-link">Automotive & Heavy Industry</a></li>
+            <li><a href="industries.html#healthcare" class="footer-link">Pharma & Healthcare</a></li>
+            <li><a href="industries.html#capex" class="footer-link">Industrial Capex</a></li>
+            <li><a href="industries.html#packaging" class="footer-link">Sustainable Packaging</a></li>
+            <li><a href="industries.html#energy" class="footer-link">Oil, Gas & Energy</a></li>
+            <li><a href="industries.html#electronics" class="footer-link">High-Tech & Electronics</a></li>
           </ul>
         </div>
 
@@ -508,9 +518,9 @@
           <h4 class="footer-heading">Client Portal</h4>
           <ul class="footer-links">
             <li><a href="dashboard.html" class="footer-link">Client Dashboard (07)</a></li>
-            <li><a href="login.html" class="footer-link">Client Login</a></li>
-            <li><a href="register.html" class="footer-link">Enterprise Registration</a></li>
-            <li><a href="contact.html#contact-form" class="footer-link">Submit New RFQ</a></li>
+            <li><a href="case-studies.html" class="footer-link">Case Studies & Proof</a></li>
+            <li><a href="supplier-network.html" class="footer-link">Supplier Network Directory</a></li>
+            <li><a href="contact.html#contact-form" class="footer-link">Submit New RFQ Brief</a></li>
           </ul>
         </div>
       </div>
