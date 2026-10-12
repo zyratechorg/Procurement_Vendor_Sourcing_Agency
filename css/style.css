@@ -1051,22 +1051,149 @@ h1 {
 }
 
 .page-hero-section {
-  padding-top: clamp(110px, 14vw, 145px);
-  padding-bottom: clamp(40px, 6vw, 70px);
+  padding-top: clamp(120px, 12vw, 148px);
+  padding-bottom: clamp(44px, 5.5vw, 60px);
   position: relative;
   text-align: center;
-  background: linear-gradient(180deg, rgba(17, 19, 21, 0.85) 0%, rgba(17, 19, 21, 0.96) 100%), url('../IMAGE/pexels-alexander-isreb-880417-1797428.jpg') center/cover no-repeat;
+  background: linear-gradient(180deg, rgba(17, 19, 21, 0.86) 0%, rgba(17, 19, 21, 0.97) 100%), url('../IMAGE/pexels-alexander-isreb-880417-1797428.jpg') center/cover no-repeat;
   border-bottom: var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.page-hero-section .container {
+  width: 100%;
 }
 
 .hero-center-box {
   max-width: 860px;
-  margin: 0 auto clamp(32px, 5vw, 48px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.page-hero-section .hero-center-box,
+.page-hero-section .section-header-center {
+  max-width: 860px;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
 }
+
+.page-hero-section .section-label {
+  margin-bottom: 16px;
+}
+
+.page-hero-section h1,
+.page-hero-section .page-hero-title,
+.page-hero-section .section-title {
+  font-family: var(--font-heading, var(--font-display));
+  font-size: clamp(2.15rem, 4.4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+  margin-top: 0;
+  margin-bottom: 18px;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+[data-theme="light"] .page-hero-section h1,
+[data-theme="light"] .page-hero-section .page-hero-title,
+[data-theme="light"] .page-hero-section .section-title {
+  color: #111315 !important;
+}
+
+.page-hero-section .section-subtitle,
+.page-hero-section .hero-lede {
+  font-size: clamp(0.95rem, 1.6vw, 1.12rem);
+  color: var(--text-secondary);
+  max-width: 760px;
+  margin: 0 auto 30px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.page-hero-section .btn-group-center {
+  margin-bottom: 32px;
+  gap: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Unified 4-Item Quick Highlight / Telemetry Bar */
+.page-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="light"] .page-hero-stats {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.page-hero-stat-item {
+  text-align: center;
+  padding: 4px 8px;
+}
+
+.page-hero-stat-val {
+  font-family: var(--font-mono);
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 4px;
+  letter-spacing: -0.02em;
+}
+
+.page-hero-stat-lbl {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-family: var(--font-mono);
+  line-height: 1.3;
+}
+
+@media (max-width: 768px) {
+  .page-hero-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 12px;
+    padding-top: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-hero-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 8px;
+  }
+  .page-hero-stat-val {
+    font-size: 1.25rem;
+  }
+  .page-hero-stat-lbl {
+    font-size: 0.7rem;
+  }
+}
+
 
 /* ==========================================================================
    Grid System & Center-Aligned Equal Cards
@@ -2007,8 +2134,8 @@ h1 {
 .footer-grid > div:not(:first-child) {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
+  text-align: left;
 }
 
 .footer-heading {
@@ -2019,7 +2146,7 @@ h1 {
   letter-spacing: 0.14em;
   color: var(--color-gold);
   margin-bottom: 20px;
-  text-align: center;
+  text-align: left;
 }
 
 .footer-links {
@@ -2029,8 +2156,8 @@ h1 {
   list-style: none;
   padding: 0;
   margin: 0;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
+  text-align: left;
 }
 
 .footer-link {
@@ -2038,11 +2165,26 @@ h1 {
   color: #9AA4AC;
   text-decoration: none;
   transition: all var(--transition-fast);
+  display: inline-block;
+  line-height: 1.45;
+  text-align: left;
 }
 
 .footer-link:hover {
   color: #FFFFFF;
-  transform: translateX(2px);
+  transform: translateX(3px);
+}
+
+[dir="rtl"] .footer-grid > div:not(:first-child),
+[dir="rtl"] .footer-heading,
+[dir="rtl"] .footer-links,
+[dir="rtl"] .footer-link {
+  align-items: flex-start;
+  text-align: right;
+}
+
+[dir="rtl"] .footer-link:hover {
+  transform: translateX(-3px);
 }
 
 .hairline-spectrum {
